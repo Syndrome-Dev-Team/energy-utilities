@@ -1,0 +1,6 @@
+{
+    auto_https disable_redirects
+}
+utilities-electrician.duckdns.org {
+    reverse_proxy 127.0.0.1:8787
+}

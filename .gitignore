@@ -1,0 +1,65 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/.vinext/
+/out/
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# local environment
+.env*
+
+# deployment and generated files
+.vercel
+next-env.d.ts
+/dist/
+/.wrangler/
+/outputs/
+/work/
+android-app/local.properties
+android-app/keystore.properties
+android-app/app/upload-keystore.jks
+sync-server/duckdns-token.txt
+sync-server/bin/
+sync-server/runtime/
+sync-server/devices.backup.json
+sync-server/network-wait.log
+
+# Android and server build/runtime data
+/android-app/.gradle/
+/android-app/**/build/
+/sync-server/devices.json
+/sync-server/*.log
+/sync-server/updates/*.apk
+
+/map-build-libs/
+/map-build-runtime/
+/supplier-data/
+
+sync-server/barcode-conflicts.json
+sync-server/migration-state.json
+sync-server/unresolved-barcodes.json
+
+/*.apk
+/*.aab
+
